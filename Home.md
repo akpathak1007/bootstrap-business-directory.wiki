@@ -1,3 +1,2 @@
-![img](https://source.unsplash.com/376KN_ISplE)
-
-#Welcome to the bootstrap-business-directory wiki!
+Home section screen short
+![home page screen short](https://raw.githubusercontent.com/akpathak1007/bootstrap-business-directory/main/screen-shorts/home.png)
